@@ -1,6 +1,29 @@
 /* portfolio-data.js -- Laura Denby's product evidence, reverse-chronological. */
 var PROJECTS = [
   {
+    title: "Data Centre Client",
+    tags: ["erp", "dynamics365", "finance"],
+    blurb: "Order-to-cash discovery and requirements for a legacy ERP to Dynamics 365 migration. September 2026 to present.",
+    detail: [
+      "Own customer-side order-to-cash analysis across four workstreams: managed services, AR payment reconciliation, electricity billing and customer invoicing.",
+      "Run stakeholder walkthroughs on real transactions to surface edge cases across CRM, ERP and billing systems — documented full end-to-end as-is for each workstream.",
+      "Baselined the current payment reconciliation process, assessed two alternative bank file formats, and arranged a live file comparison to settle the question on evidence rather than opinion.",
+      "Defined CRM field requirements for invoicing (template, appendix opt-in, delivery channel) and pushed for early change requests given their lead time.",
+      "Assessed invoice generation options including a third-party product, a custom CRM build and an internal option — putting a new alternative on the table.",
+      "Set scope boundaries that kept analysis moving despite blockers, including an IoT dependency and keeping the target ERP out of the baseline until current state was settled.",
+      "Captured PEPPOL e-invoicing requirement for 41 government customers and flagged it as a long-lead item to avoid a critical-path surprise."
+    ],
+    outcomes: [
+      "Retained on order-to-cash by the program lead when the program attempted to move me to other workstreams — the only analyst holding the customer-side knowledge end to end.",
+      "Caught an accrual calculation error in a walkthrough before it was documented and carried into requirements."
+    ],
+    features: [
+      "Dynamics 365 F&O", "Dynamics 365 CE", "ERP migration", "Bank file reconciliation",
+      "PEPPOL e-invoicing", "Azure DevOps", "Order-to-cash", "Remittance matching", "ETL analysis"
+    ],
+    featuresTitle: "Systems and concepts"
+  },
+  {
     title: "FashionBiz B2B and Supply Chain Portals",
     logo: "assets/fashion-biz-logo.jpg",
     tags: ["integration", "dynamics365", "ecommerce", "supplychain", "AI"],
